@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ebay-vero-risk-checker"
+version = "1.0.0"
+description = "Audit eBay listing drafts for VeRO trademark-takedown and dropshipping-policy risk before publishing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hasnaat Anjum" }]
+dependencies = []
+
+[project.scripts]
+ebay-vero-risk-checker = "ebay_vero_risk_checker.cli:main"
+
+[tool.setuptools]
+packages = ["ebay_vero_risk_checker"]
